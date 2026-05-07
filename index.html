@@ -2,11 +2,40 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+  <meta name="description" content="LUMEX — преміум стоматологічна клініка в Києві. Лікування без болю, імплантація, вініри, брекети. Запис онлайн. Консультація безкоштовно.">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type"        content="website">
+  <meta property="og:url"         content="https://lumexdental.com/">
+  <meta property="og:title"       content="LUMEX Dental — Premium Clinic Kyiv">
+  <meta property="og:description" content="World-class dental care in the heart of Kyiv. Pain-free treatment, implantation, veneers, orthodontics. Free first consultation.">
+  <meta property="og:image"       content="https://lumexdental.com/og-image.jpg">
+  <!-- TODO: створіть og-image.jpg розміром 1200×630px з логотипом і фото клініки -->
+
+  <!-- Twitter / Telegram preview -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="LUMEX Dental — Premium Clinic Kyiv">
+  <meta name="twitter:description" content="World-class dental care in the heart of Kyiv. Free consultation.">
+  <meta name="twitter:image"       content="https://lumexdental.com/og-image.jpg">
+
+  <!-- Apple touch icon -->
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <!-- TODO: замініть favicon.svg на apple-touch-icon.png (180×180px) для iOS -->
+
+  <!-- Analytics placeholders -->
+  <!-- GA4: вставити тег Google Analytics 4 тут -->
+  <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script> -->
+
+  <!-- Meta Pixel: вставити тут -->
+  <!-- <script>!function(f,b,e,v,n,t,s)...</script> -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF83MzU1XzY1KSI+CjxjaXJjbGUgY3g9IjEyOCIgY3k9IjEyOCIgcj0iMTI4IiBmaWxsPSIjMzU5OEFGIi8+CjxwYXRoIGQ9Ik0yMDYuODU1IDkzLjE3OThDMjA2LjEwMiAxMTAuODE4IDE4Ni44OTMgMTI4LjA4MiAxODUuMDEgMTQ3LjU5N0MxODQuMjU3IDE2Ni43MzYgMTgyLjM3MyAxODIuODczIDE3OC45ODQgMTk2LjAwOUMxNjUuMDQ4IDI0Mi45MTkgMTQ4LjA5OSAyMDUuMDE1IDE1Mi4yNDIgMTcyLjc0MUMxNTQuMTI1IDEyOS41ODMgMTAxLjc3MSAxMjkuNTgzIDEwMy42NTQgMTcyLjc0MUMxMDcuNzk3IDIwNC42NCA5MC40NzE3IDI0Mi41NDQgNzYuOTEyNCAxOTYuMDA5QzczLjUyMjYgMTgyLjg3MyA3MS42Mzk0IDE2Ni43MzYgNzAuODg2MSAxNDcuNTk3QzcwLjg4NjEgMTQxLjIxNyA2OS4wMDI5IDEzNS41ODcgNjUuMjM2NSAxMzAuMzMzQzU2LjU3MzYgMTE3LjU3NCA1MS4zMDA1IDEwNS4xODkgNDkuMDQwNiA5My41NTUyQzQzLjAxNDMgNjIuNzgxNiA2My43Mjk4IDM3LjI2MiA5Ni40OTggMzkuMTM4NUMxMDUuNTM3IDM5LjUxMzggMTE0LjU3NyA0MS4zOTAyIDEyNC4zNyA0NC4zOTI1QzEyNy4wMDYgNDUuNTE4NCAxMjkuMjY2IDQ1LjUxODQgMTMxLjUyNiA0NC4zOTI1QzE0MS4zMTkgNDEuMzkwMiAxNTAuNzM1IDM5LjUxMzggMTU5LjM5OCAzOS4xMzg1QzE5Mi4xNjYgMzYuODg2NyAyMTMuMjU4IDYyLjQwNjMgMjA2Ljg1NSA5My4xNzk4WiIgZmlsbD0id2hpdGUiLz4KPC9nPgo8ZGVmcz4KPGNsaXBQYXRoIGlkPSJjbGlwMF83MzU1XzY1Ij4KPHJlY3Qgd2lkdGg9IjI1NiIgaGVpZ2h0PSIyNTYiIGZpbGw9IndoaXRlIi8+CjwvY2xpcFBhdGg+CjwvZGVmcz4KPC9zdmc+">
   <link rel="shortcut icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF83MzU1XzY1KSI+CjxjaXJjbGUgY3g9IjEyOCIgY3k9IjEyOCIgcj0iMTI4IiBmaWxsPSIjMzU5OEFGIi8+CjxwYXRoIGQ9Ik0yMDYuODU1IDkzLjE3OThDMjA2LjEwMiAxMTAuODE4IDE4Ni44OTMgMTI4LjA4MiAxODUuMDEgMTQ3LjU5N0MxODQuMjU3IDE2Ni43MzYgMTgyLjM3MyAxODIuODczIDE3OC45ODQgMTk2LjAwOUMxNjUuMDQ4IDI0Mi45MTkgMTQ4LjA5OSAyMDUuMDE1IDE1Mi4yNDIgMTcyLjc0MUMxNTQuMTI1IDEyOS41ODMgMTAxLjc3MSAxMjkuNTgzIDEwMy42NTQgMTcyLjc0MUMxMDcuNzk3IDIwNC42NCA5MC40NzE3IDI0Mi41NDQgNzYuOTEyNCAxOTYuMDA5QzczLjUyMjYgMTgyLjg3MyA3MS42Mzk0IDE2Ni43MzYgNzAuODg2MSAxNDcuNTk3QzcwLjg4NjEgMTQxLjIxNyA2OS4wMDI5IDEzNS41ODcgNjUuMjM2NSAxMzAuMzMzQzU2LjU3MzYgMTE3LjU3NCA1MS4zMDA1IDEwNS4xODkgNDkuMDQwNiA5My41NTUyQzQzLjAxNDMgNjIuNzgxNiA2My43Mjk4IDM3LjI2MiA5Ni40OTggMzkuMTM4NUMxMDUuNTM3IDM5LjUxMzggMTE0LjU3NyA0MS4zOTAyIDEyNC4zNyA0NC4zOTI1QzEyNy4wMDYgNDUuNTE4NCAxMjkuMjY2IDQ1LjUxODQgMTMxLjUyNiA0NC4zOTI1QzE0MS4zMTkgNDEuMzkwMiAxNTAuNzM1IDM5LjUxMzggMTU5LjM5OCAzOS4xMzg1QzE5Mi4xNjYgMzYuODg2NyAyMTMuMjU4IDYyLjQwNjMgMjA2Ljg1NSA5My4xNzk4WiIgZmlsbD0id2hpdGUiLz4KPC9nPgo8ZGVmcz4KPGNsaXBQYXRoIGlkPSJjbGlwMF83MzU1XzY1Ij4KPHJlY3Qgd2lkdGg9IjI1NiIgaGVpZ2h0PSIyNTYiIGZpbGw9IndoaXRlIi8+CjwvY2xpcFBhdGg+CjwvZGVmcz4KPC9zdmc+">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>LUMEX Dental — Premium Clinic Kyiv</title>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Instrument+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Geologica:wght@300;400;500;800&display=swap" rel="stylesheet">
+  <link rel="canonical" href="https://lumexdental.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Instrument+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Geologica:wght@300;400;500;800&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -426,7 +455,7 @@ h1.hero-h1 .line3 {
 
 /* ===== SERVICES ===== */
 .svc-img-cell {
-  grid-column: 2 / 4;
+  grid-column: 2 / 4; grid-row: 4;
   position: relative; overflow: hidden;
   min-height: 200px;
 }
@@ -470,7 +499,7 @@ h1.hero-h1 .line3 {
   background: radial-gradient(circle, rgba(77,163,232,0.15) 0%, transparent 70%);
 }
 .svc-featured {
-  grid-column: 3; grid-row: 1 / 3; background: #3598AF;
+  grid-column: 3; grid-row: 1 / 3; background: #3598AF; align-self: stretch;
   padding: 48px 40px; display: flex; flex-direction: column; justify-content: space-between;
   position: relative; overflow: hidden;
 }
@@ -497,6 +526,24 @@ h1.hero-h1 .line3 {
 .svc-desc { font-size: 0.82rem; color: var(--gray-500); line-height: 1.75; margin-bottom: 16px; font-weight: 300; }
 .svc-price { font-family: 'Geologica', sans-serif; font-size: 0.78rem; font-weight: 500; color: #3598AF; letter-spacing: 0; }
 .svc-arrow { position: absolute; right: 24px; top: 50%; transform: translateY(-50%); font-size: 1.1rem; color: rgba(53,152,175,0.35); transition: all 0.25s; }
+/* Burger hidden on desktop — shown only inside @media (max-width: 480px) */
+.burger { display: none; }
+.mobile-drawer { display: none; }
+/* svc-cards-row: on desktop, display:contents passes children to parent grid */
+/* Safari fix: we set explicit grid placement on each card */
+.svc-cards-row { display: contents; } /* wrapper removed from HTML — rule kept for safety */
+.svc-scroll-hint { display: none; }
+/* Explicit grid placement — no wrapper, cards are direct grid children */
+/* Row 1: header(1/3) + featured(col3, row1/3) */
+/* Row 2: card01(col1) + card02(col2) + featured continues */
+/* Row 3: card03 + card04 + card05 */
+/* Row 4: card06 + img-cell(2/4) */
+.svc-card:nth-child(1) { grid-column: 1; grid-row: 2; }
+.svc-card:nth-child(2) { grid-column: 2; grid-row: 2; }
+.svc-card:nth-child(3) { grid-column: 1; grid-row: 3; }
+.svc-card:nth-child(4) { grid-column: 2; grid-row: 3; }
+.svc-card:nth-child(5) { grid-column: 3; grid-row: 3; }
+.svc-card:nth-child(6) { grid-column: 1; grid-row: 4; }
 .svc-card:hover .svc-arrow { color: #3598AF; transform: translateY(-50%) translateX(4px); }
 
 /* ===== PROCESS ===== */
@@ -1081,12 +1128,15 @@ footer > * { position: relative; z-index: 1; }
   .section-lead { font-size: 0.9rem; max-width: 100%; }
 
   /* ── NAV — burger ───────────────────────────────────────── */
+  .burger { display: flex; }
+  .mobile-drawer { display: block; }
   nav {
     padding: 0 20px;
     height: 60px;
     background: rgba(0,0,0,0.45);
+    grid-template-columns: 1fr auto;
   }
-  /* Hide links, lang toggle, book button */
+  /* Hide desktop nav items */
   .nav-links { display: none; }
   .lang-toggle { display: none; }
   .nav-btn { display: none; }
@@ -1287,22 +1337,23 @@ footer > * { position: relative; z-index: 1; }
   }
   .svc-featured h4 { font-size: 1.3rem; }
 
-  /* Service cards — horizontal scroll row */
-  .svc-cards-scroll {
+  /* Service cards — horizontal scroll via cards-row wrapper */
+  .svc-cards-row {
     display: flex;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
     -webkit-overflow-scrolling: touch;
-    gap: 0;
     scrollbar-width: none;
+    width: 100%;
   }
-  .svc-cards-scroll::-webkit-scrollbar { display: none; }
+  .svc-cards-row::-webkit-scrollbar { display: none; }
   .svc-card {
     min-width: 75vw;
     max-width: 75vw;
     scroll-snap-align: start;
     flex-shrink: 0;
     border-right: 1px solid rgba(53,152,175,0.12);
+    border-bottom: none;
     padding: 22px 18px;
   }
   .svc-card:last-child { border-right: none; }
@@ -1488,10 +1539,31 @@ footer > * { position: relative; z-index: 1; }
       <span id="langLabel">EN</span>
     </button>
     <a href="#booking" class="nav-btn" data-t="nav-book">Book Free Visit</a>
-    <button class="burger" id="burgerBtn" onclick="toggleMenu()" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
   </div>
+
+  <!-- Burger button — outside nav-right, always visible on mobile -->
+  <button class="burger" id="burgerBtn" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <!-- Mobile drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <ul class="drawer-links">
+      <li><a href="#services" onclick="closeMenu()" data-t="nav-services">Services</a></li>
+      <li><a href="#team"     onclick="closeMenu()" data-t="nav-doctors">Doctors</a></li>
+      <li><a href="#prices"   onclick="closeMenu()" data-t="nav-prices">Prices</a></li>
+      <li><a href="#reviews"  onclick="closeMenu()" data-t="nav-reviews">Reviews</a></li>
+      <li><a href="#faq"      onclick="closeMenu()" data-t="nav-faq">FAQ</a></li>
+    </ul>
+    <div class="drawer-actions">
+      <button class="drawer-lang" onclick="toggleLang(); closeMenu()">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <span id="drawerLangLabel">EN</span>
+      </button>
+      <a href="#booking" class="drawer-book" onclick="closeMenu()" data-t="nav-book">Book Free Visit</a>
+    </div>
+  </div>
+
 </nav>
 
 <!-- HERO -->
@@ -1500,7 +1572,7 @@ footer > * { position: relative; z-index: 1; }
   <div class="hero-bg"></div>
   <video class="hero-bg-img" autoplay muted loop playsinline style="playback-rate:0.7"
        src="https://res.cloudinary.com/dqv46rg8k/video/upload/q_auto/f_auto/v1777303034/Dental_Clinic_-_compressed_aiodhg.mp4">
-  <img src="teeth-hero.png" alt="LUMEX dental visual">
+  <img src="teeth-hero.png" alt="LUMEX Dental — crystal tooth visual" width="1920" height="1080">
 </video>
   <div class="hero-bg-veil"></div>
 
@@ -1584,7 +1656,8 @@ footer > * { position: relative; z-index: 1; }
         <div class="about-img-wrap">
           <img class="about-img"
             src="https://res.cloudinary.com/dqv46rg8k/image/upload/v1777454787/interoir_ydugsz.webp"
-            alt="LUMEX Dental Clinic interior">
+            alt="LUMEX Dental Clinic interior — modern reception and treatment room"
+            loading="lazy" width="800" height="1040">
           <div class="about-img-overlay"></div>
         </div>
         <div class="about-pill">
@@ -1625,7 +1698,6 @@ footer > * { position: relative; z-index: 1; }
         <div class="svc-feat-bg"></div>
       </div>
 
-      <div class="svc-cards-scroll">
       <div class="svc-card">
         <div class="svc-num">01</div>
         <div class="svc-name" data-t="svc-n-1">Caries Treatment</div>
@@ -1667,7 +1739,6 @@ footer > * { position: relative; z-index: 1; }
         <div class="svc-desc" data-t="svc-d-6">Professional cleaning, gum treatment and long-term health maintenance programmes.</div>
         <div class="svc-price"><span class="from-word" data-t="word-from">from</span> ₴1 400</div>
         <span class="svc-arrow">→</span>
-      </div>
       </div>
       <div class="svc-scroll-hint"><span class="active"></span><span></span><span></span><span></span><span></span><span></span></div>
       <div class="svc-img-cell">
@@ -1740,7 +1811,8 @@ footer > * { position: relative; z-index: 1; }
         <div class="team-photo-wrap">
           <img class="team-photo"
             src="https://res.cloudinary.com/dqv46rg8k/image/upload/v1777454787/doctor-1_utjkvp.webp"
-            alt="Dr. Olena Kovalenko">
+            alt="Dr. Olena Kovalenko — Chief Physician, General Dentist at LUMEX Dental Kyiv"
+            loading="lazy" width="600" height="800">
           <div class="team-photo-tint"></div>
           <div class="team-info-overlay">
             <div class="team-name" data-t="doc1-name">Olena Kovalenko</div>
@@ -1757,7 +1829,8 @@ footer > * { position: relative; z-index: 1; }
         <div class="team-photo-wrap">
           <img class="team-photo"
             src="https://res.cloudinary.com/dqv46rg8k/image/upload/v1777454787/doctor-2_bcg0hf.webp"
-            alt="Dr. Mykhailo Savchenko">
+            alt="Dr. Mykhailo Savchenko — Oral Surgeon and Implantologist at LUMEX Dental Kyiv"
+            loading="lazy" width="600" height="800">
           <div class="team-photo-tint"></div>
           <div class="team-info-overlay">
             <div class="team-name" data-t="doc2-name">Mykhailo Savchenko</div>
@@ -1774,7 +1847,8 @@ footer > * { position: relative; z-index: 1; }
         <div class="team-photo-wrap">
           <img class="team-photo"
             src="https://res.cloudinary.com/dqv46rg8k/image/upload/v1777454787/doctor-3_acy4bb.webp"
-            alt="Dr. Yuliia Petrenko">
+            alt="Dr. Yuliia Petrenko — Orthodontist, Invisalign Certified at LUMEX Dental Kyiv"
+            loading="lazy" width="600" height="800">
           <div class="team-photo-tint"></div>
           <div class="team-info-overlay">
             <div class="team-name" data-t="doc3-name">Yuliia Petrenko</div>
@@ -1945,20 +2019,20 @@ footer > * { position: relative; z-index: 1; }
             <span class="ci-icon" style="background:rgba(37,211,102,0.2);">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" fill="rgba(37,211,102,0.9)"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.845L.057 23.5l5.819-1.527A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.064-1.41l-.363-.217-3.455.906.922-3.364-.237-.386A9.818 9.818 0 1112 21.818z" fill="rgba(37,211,102,0.9)"/></svg>
             </span>
-            <span><a href="https://wa.me/380441234567" target="_blank" style="color:var(--white);text-decoration:none;"><strong>WhatsApp</strong></a></span>
+            <span><a href="https://wa.me/380441234567" target="_blank" style="color:var(--white);text-decoration:none;" rel="noopener noreferrer"><strong>WhatsApp</strong></a></span>
           </div>
           <div class="ci">
             <span class="ci-icon" style="background:rgba(41,182,246,0.2);">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248l-2.018 9.51c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L6.33 14.447l-2.948-.924c-.642-.196-.655-.642.134-.953l11.52-4.44c.535-.194 1.003.131.526.118z" fill="rgba(41,182,246,0.85)"/></svg>
             </span>
-            <span><a href="https://t.me/lumexdental" target="_blank" style="color:var(--white);text-decoration:none;"><strong>Telegram</strong></a></span>
+            <span><a href="https://t.me/lumexdental" target="_blank" style="color:var(--white);text-decoration:none;" rel="noopener noreferrer"><strong>Telegram</strong></a></span>
           </div>
           <div class="ci"><span class="ci-icon">🕐</span><span data-t="faq-hours">Mon–Fri: 9:00–20:00 · Sat: 10:00–18:00</span></div>
         </div>
         <!-- Address + Map -->
         <div class="faq-address">
           <div class="ci" style="margin-bottom:12px;"><span class="ci-icon">📍</span><span><strong data-t="faq-address">12 Khreshchatyk St, Kyiv</strong></span></div>
-          <a href="https://maps.google.com/?q=Khreshchatyk+12+Kyiv" target="_blank" class="faq-map-link">
+          <a href="https://maps.google.com/?q=Khreshchatyk+12+Kyiv" target="_blank" class="faq-map-link" rel="noopener noreferrer">
             <div class="faq-map-placeholder">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="rgba(77,163,232,0.8)"/></svg>
               <span data-t="map-link">Open in Google Maps →</span>
@@ -2079,16 +2153,16 @@ footer > * { position: relative; z-index: 1; }
         <li><a href="#" data-t="fl-h2">Sat: 10:00–18:00</a></li>
       </ul>
       <div class="footer-socials">
-        <a href="https://instagram.com/lumexdental" target="_blank" class="social-icon" title="Instagram">
+        <a href="https://instagram.com/lumexdental" target="_blank" class="social-icon" title="Instagram" rel="noopener noreferrer">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
         </a>
-        <a href="https://facebook.com/lumexdental" target="_blank" class="social-icon" title="Facebook">
+        <a href="https://facebook.com/lumexdental" target="_blank" class="social-icon" title="Facebook" rel="noopener noreferrer">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
-        <a href="https://wa.me/380441234567" target="_blank" class="social-icon" title="WhatsApp">
+        <a href="https://wa.me/380441234567" target="_blank" class="social-icon" title="WhatsApp" rel="noopener noreferrer">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" fill="currentColor"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.845L.057 23.5l5.819-1.527A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.064-1.41l-.363-.217-3.455.906.922-3.364-.237-.386A9.818 9.818 0 1112 21.818z" fill="currentColor"/></svg>
         </a>
-        <a href="https://t.me/lumexdental" target="_blank" class="social-icon" title="Telegram">
+        <a href="https://t.me/lumexdental" target="_blank" class="social-icon" title="Telegram" rel="noopener noreferrer">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248l-2.018 9.51c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L6.33 14.447l-2.948-.924c-.642-.196-.655-.642.134-.953l11.52-4.44c.535-.194 1.003.131.526.118z" fill="currentColor"/></svg>
         </a>
       </div>
